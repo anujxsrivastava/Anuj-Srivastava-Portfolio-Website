@@ -13,7 +13,7 @@ export const profile = {
   // below -- never both, or the same face appears twice on one page.
   photo: "/assets/anuj.jpeg",
   photoAlt: "Anuj Srivastava",
-  githubUrl: "https://github.com/yourentertainments10-coder",
+  githubUrl: "https://github.com/anujxsrivastava",
   linkedinUrl: "https://www.linkedin.com/in/anuj-srivastava-20a5b229a/",
 };
 
@@ -49,7 +49,7 @@ export const projects = [
     ],
     stack: ["Python", "FastAPI", "PostgreSQL", "React", "Pytest"],
     media: { type: "image", src: "/assets/researchflow.svg" },
-    repoUrl: "https://github.com/yourentertainments10-coder/ResearchFlow",
+    repoUrl: "https://github.com/anujxsrivastava/ResearchFlow",
     liveUrl: "https://researchflow.yourentertainments10.workers.dev/",
   },
   {
@@ -77,7 +77,7 @@ export const projects = [
       "Beat Flash analyses an audio track for beat and onset timing, maps those timestamps to source footage, and uses FFmpeg to render a sequence of timed cuts. I built the Python pipeline and explored its behaviour on different audio and video inputs. It is a proof of concept: beat detection and rendering work for tested inputs, while complex rhythms and production-grade editing controls remain limitations.",
     stack: ["Python", "librosa", "FFmpeg", "NumPy"],
     media: { type: "image", src: "/assets/beat-flash.svg" },
-    repoUrl: "https://github.com/yourentertainments10-coder/Video-Editor",
+    repoUrl: "https://github.com/anujxsrivastava/Video-Editor",
     liveUrl: null,
   },
 
@@ -93,7 +93,7 @@ export const projects = [
     stack: ["Python", "OpenCV", "YOLOv8", "MediaPipe", "Flask", "MySQL"],
     media: { type: "image", src: "/assets/smart classroom.png" },
     repoUrl:
-      "https://github.com/yourentertainments10-coder/smart-attendance-system",
+      "https://github.com/anujxsrivastava/smart-attendance-system",
   },
   {
     featured: false,
@@ -103,7 +103,7 @@ export const projects = [
     oneLiner:
       "Browser chess interface with move validation and game-state logic implemented from scratch, without a chess library.",
     stack: ["React", "JavaScript", "CSS"],
-    repoUrl: "https://github.com/yourentertainments10-coder/Chess",
+    repoUrl: "https://github.com/anujxsrivastava/Chess",
   },
   {
     featured: false,
@@ -148,7 +148,7 @@ export const projects = [
       "Role-based portal with separate student and faculty dashboards, records, and attendance workflows.",
     stack: ["Python", "Flask", "MySQL"],
     repoUrl:
-      "https://github.com/yourentertainments10-coder/Student_Faculty_System",
+      "https://github.com/anujxsrivastava/Student_Faculty_System",
   },
   {
     featured: false,
