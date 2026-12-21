@@ -1,5 +1,9 @@
 # Anuj Srivastava — Portfolio
 
+[View my portfolio](https://anujsrivastavaportfolio.vercel.app/) · [GitHub](https://github.com/anujxsrivastava) · [LinkedIn](https://www.linkedin.com/in/anuj-srivastava-20a5b229a/)
+
+My portfolio brings together backend development, workflow automation and computer vision projects. Start with [Universal Search](https://github.com/anujxsrivastava/Universal-Search) for local document retrieval or [Video Editor](https://github.com/anujxsrivastava/Video-Editor) for offline media processing.
+
 Single-page React portfolio. All content lives in one file (`src/portfolioData.js`)
 so copy, projects, and links can be edited without touching layout code.
 
