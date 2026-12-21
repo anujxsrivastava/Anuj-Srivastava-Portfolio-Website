@@ -1,5 +1,7 @@
 # Anuj Srivastava — Portfolio
 
+[![CI](https://github.com/anujxsrivastava/Anuj-Srivastava-Portfolio-Website/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/anujxsrivastava/Anuj-Srivastava-Portfolio-Website/actions/workflows/ci.yml)
+
 [View my portfolio](https://anujsrivastavaportfolio.vercel.app/) · [GitHub](https://github.com/anujxsrivastava) · [LinkedIn](https://www.linkedin.com/in/anuj-srivastava-20a5b229a/)
 
 My portfolio brings together backend development, workflow automation and computer vision projects. Start with [Universal Search](https://github.com/anujxsrivastava/Universal-Search) for local document retrieval or [Video Editor](https://github.com/anujxsrivastava/Video-Editor) for offline media processing.

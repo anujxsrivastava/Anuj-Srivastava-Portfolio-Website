@@ -19,3 +19,4 @@ jobs:
           node-version: '22'
       - run: npm ci
       - run: npm run build
+      - run: node --experimental-test-coverage --test-coverage-include='src/portfolioData.js' --test tests/portfolio.test.mjs
